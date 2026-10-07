@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Skriper — Support Chat Tool — become a support agent on virtually any website."/>
+<img src="assets/banner.svg" width="100%" alt="Skriper — Live support. One console."/>
 
 <br/>
 
@@ -8,7 +8,7 @@
 
 # Skriper
 
-### Support Chat Tool — become a support agent on virtually any website.
+### Live support. One console.
 
 <img src="https://img.shields.io/badge/Category-Utilities-c9a855?style=for-the-badge&labelColor=0d0d0d" alt="Category: Utilities"/>
 <img src="https://img.shields.io/badge/Status-Live-ffffff?style=for-the-badge&labelColor=0d0d0d" alt="Status: Live"/>
@@ -27,80 +27,60 @@
 
 <img src="assets/divider.svg" width="100%" height="4" alt=""/>
 
-## 📋 Table of contents
+## Overview
 
-- [Overview](#-overview)
-- [Key features](#-key-features)
-- [Screenshots](#-screenshots)
-- [How it works](#%EF%B8%8F-how-it-works)
-- [Use cases](#-use-cases)
-- [Pricing](#-pricing)
-- [Free live demonstration](#-free-live-demonstration)
-- [Links](#-links)
+**Skriper brings live customer support and browser-extension management into one workspace.** Support teams can handle conversations, view authorized screen sessions, record sessions and send alerts from a centralized dashboard.
+
+Custom-branded extensions and real-time updates keep the browser experience connected to the team's workflow.
+
+> This is Skriper's public product presentation. For access, supported configurations and current plans, visit [skriper.io](https://skriper.io/).
+
+[Platform highlights](#platform-highlights) · [Screenshots](#screenshots) · [Getting started](#getting-started) · [Links](#links)
 
 <img src="assets/divider.svg" width="100%" height="4" alt=""/>
 
-## 🧭 Overview
-
-Skriper is a professional browser extension platform and Support Chat Tool. It provides an advanced extension system for website customization, header management and cookie handling — professional-grade tools for power users — and lets you replace and deploy a support chat button on any website.
-
-The platform allows you to become a support agent on virtually any website. Built on a WebSocket-based infrastructure with no blocking issues, it offers real-time injection and deployment, a centralized agent management dashboard and real-time synchronization across all agents — designed to handle high volumes of client interactions efficiently.
-
-Whether you're managing a single operator or an entire team, Skriper offers a fast and reliable solution for customer communication. Customized landing pages tailored to your office and workflow can also be provided. Extensions work smoothly on sites with strict Content Security Policy settings, and updates are pushed to all extensions instantly without reinstallation.
+## Platform highlights
 
 <table>
 <tr>
-<td align="center" width="25%"><b>Category</b><br/><sub>Utilities</sub></td>
-<td align="center" width="25%"><b>Status</b><br/><sub>Live</sub></td>
-<td align="center" width="25%"><b>Bundle</b><br/><sub>Utilities (−2%)</sub></td>
-<td align="center" width="25%"><b>Pricing</b><br/><sub>Sign in to see pricing</sub></td>
+<td width="50%" valign="top"><b>💬 Live support</b><br/><sub>Client conversations and a shared agent workspace for day-to-day support.</sub></td>
+<td width="50%" valign="top"><b>🖥️ Screen sessions</b><br/><sub>Screen monitoring and control for authorized assistance, with session recording.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>🔔 Alerts</b><br/><sub>Send alerts through the connected extension experience.</sub></td>
+<td width="50%" valign="top"><b>🏷️ Your brand</b><br/><sub>Generate extensions with your own name, description and logo.</sub></td>
 </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" height="4" alt=""/>
+### One support workspace
+- **Central dashboard:** manage agents, extensions and client interactions in one place.
+- **Live coordination:** keep connected agents synchronized as they work.
+- **Session tools:** assist users through authorized screen monitoring and control; record sessions when permitted.
+- **Alerts:** send timely notices to connected users.
 
-## ✨ Key features
+### A managed extension experience
+- **Custom branding:** adapt the extension's name, description and logo to your organization.
+- **Real-time updates:** push supported extension updates without asking users to reinstall.
+- **Website customization:** configure supported browser experiences for websites and workflows you are authorized to manage.
+- **Administration:** manage extensions, review analytics and access balance and billing tools from the dashboard.
 
-### 💬 Support chat
+**Availability:** features depend on the selected service, account setup, browser permissions and supported website configuration. Confirm the tools included in your workspace with the Skriper team.
 
-- **Support Chat Button Replacement & Deployment on Any Website**.
-- **Become a Support Agent on Virtually Any Website** with **Live Client Interaction & Support Tools**.
-- **Advanced Control CRM System** and **Centralized Agent Management Dashboard**.
-- **Real-Time Synchronization Across All Agents**.
-
-### ⚡ Extension engine
-
-- **Dynamic Code Injection** — inject custom JavaScript on any website, globally or per site, in real time.
-- **Header Manipulation** — modify HTTP headers and cookies; customise requests and site behaviour.
-- **Targeted Execution** — execute code on specific domains or globally across all websites.
-- **CSP Compatibility** — works smoothly on sites with strict Content Security Policy settings.
-
-### 📡 Infrastructure
-
-- **WebSocket-Based Infrastructure with No Blocking Issues**.
-- **Real-Time Injection & Deployment System** — push updates to all extensions instantly without reinstallation.
-- **∞ websites supported** · 24/7 priority support.
-
-### 🧰 Tooling & business
-
-- **Admin Dashboard** — manage extensions, view analytics and control all features from one place.
-- **Extension Generator** — create custom-branded extensions with your own name, description and logo in seconds.
-- **Billing System** — built-in balance management, crypto payments and automated service delivery.
-- **Additional services** — Add Website, Branding Change, Redactor Extension, Custom Feature; customised landing pages on request.
+**Responsible use:** use screen access, recording and browser customization only with appropriate authorization and any required notice or consent.
 
 <img src="assets/divider.svg" width="100%" height="4" alt=""/>
 
-## 🖼️ Screenshots
+## Screenshots
 
-> Product images from [skriper.io](https://skriper.io/) and the [service page](https://drogoz.network/services/Skriper/) on drogoz.network.
+> Existing product screenshots. Interface details may vary by version and account configuration.
 
 <table>
 <tr>
 <td width="50%" align="center"><img src="assets/skriper-site-0.jpg" alt="Skriper — Support Chat Tool"/><br/><sub>Skriper — Support Chat Tool</sub></td>
-<td width="50%" align="center"><img src="assets/skriper-site-1.jpg" alt="Skriper — From purchase to running in minutes"/><br/><sub>Skriper — From purchase to running in minutes</sub></td>
+<td width="50%" align="center"><img src="assets/skriper-site-1.jpg" alt="Skriper — onboarding overview"/><br/><sub>Skriper — onboarding overview</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/skriper-site-2.jpg" alt="Skriper — Powerful features"/><br/><sub>Skriper — Powerful features</sub></td>
+<td width="50%" align="center"><img src="assets/skriper-site-2.jpg" alt="Skriper — platform features"/><br/><sub>Skriper — platform features</sub></td>
 <td width="50%" align="center"><img src="assets/skriper-product-1.png" alt="Skriper — product interface"/><br/><sub>Skriper — product interface</sub></td>
 </tr>
 <tr>
@@ -110,69 +90,18 @@ Whether you're managing a single operator or an entire team, Skriper offers a fa
 
 <img src="assets/divider.svg" width="100%" height="4" alt=""/>
 
-## ⚙️ How it works
+## Getting started
 
-**From purchase to running in minutes**
+1. **See the workflow.** Explore [skriper.io](https://skriper.io/) or request a [free live demonstration](https://t.me/drogoz).
+2. **Choose your setup.** Confirm the required websites, team access, branding and available session tools.
+3. **Connect your team.** Use the dashboard to access your extensions and start authorized support sessions.
 
-```mermaid
-%%{init: {'theme': 'dark', 'themeVariables': { 'primaryColor': '#1a1a1a', 'primaryTextColor': '#ffffff', 'primaryBorderColor': '#c9a855', 'lineColor': '#c9a855', 'secondaryColor': '#0d0d0d', 'tertiaryColor': '#0d0d0d', 'clusterBkg': '#0d0d0d', 'clusterBorder': '#404040', 'edgeLabelBackground': '#0d0d0d', 'fontFamily': 'Inter, Segoe UI, sans-serif' } } }%%
-flowchart LR
-    A["1 · Purchase Access<br/>contact the team on Telegram, pick a plan"] --> B["2 · Access Your Dashboard<br/>credentials · download extensions & packages"]
-    B --> C["3 · Deploy & Start Working<br/>connect agents, work with clients in real time"]
-    subgraph Runtime["Runtime"]
-        direction LR
-        X["Browser extension<br/>code injection · headers · cookies · CSP-ready"] <-->|"WebSocket"| S["Skriper server<br/>real-time sync · instant updates"]
-        S <--> D["Agent dashboard / CRM<br/>multi-agent · analytics · billing"]
-    end
-    C --> Runtime
-```
+### Pricing and access
+See the [official Skriper website](https://skriper.io/) for current service options, or contact [@drogoz](https://t.me/drogoz) for a demonstration and an offer that fits your team. Network packages and pricing are available at [Drogoz Network](https://drogoz.network/pricing/).
 
 <img src="assets/divider.svg" width="100%" height="4" alt=""/>
 
-## 🎯 Use cases
-
-<table>
-<tr>
-<td width="50%" valign="top"><b>🎧 Live support teams</b><br/><sub>Replace the support chat button on any website and handle client conversations in real time.</sub></td>
-<td width="50%" valign="top"><b>👥 Multi-agent offices</b><br/><sub>Centralized agent management with real-time synchronization across all agents.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><b>🧪 Power users</b><br/><sub>Targeted or global code injection, header and cookie control, CSP-compatible.</sub></td>
-<td width="50%" valign="top"><b>🏷️ White-label operators</b><br/><sub>Generate custom-branded extensions with your own name, description and logo.</sub></td>
-</tr>
-</table>
-
-<img src="assets/divider.svg" width="100%" height="4" alt=""/>
-
-## 💳 Pricing
-
-> **Sign in at [drogoz.network](https://drogoz.network/accounts/login/) to see pricing.** Billed per user · Min. 10 users.
-
-Skriper is part of the **Utilities** bundle (−2%) — *Core utility tools* — and of **All In One** (−10%) — *Every product, best price*. Take several products together and save more: [Packages & bundles](https://drogoz.network/#packages) · [Pricing & calculator](https://drogoz.network/pricing/).
-
-| Bundle | Discount | Included |
-|---|---|---|
-| **Utilities** | −2% | Drog AI, MyMask AI, Replika, IMPERATORI, RiderSwap, Vadira, Skriper |
-| **All In One** | −10% | Drog AI, MyMask AI, Replika, Lidaro AI, IMPERATORI, ZOI Talks, RiderSwap, HyperBlast AI, VerifHub AI, Vadira, Skriper |
-
-<img src="assets/divider.svg" width="100%" height="4" alt=""/>
-
-## 🎥 Free live demonstration
-
-<div align="center">
-
-**A live demonstration is 100% free on every product.**<br/>
-See Skriper in action before you pay — our agent gets in touch and walks you through a live demonstration.
-
-<a href="https://t.me/drogoz"><img src="https://img.shields.io/badge/Request%20a%20free%20demonstration%20on%20Telegram-c9a855?style=for-the-badge&logo=telegram&logoColor=black" alt="Request a demonstration"/></a>
-
-<sub>Registration is handled by our team — get in touch and receive personal access.</sub>
-
-</div>
-
-<img src="assets/divider.svg" width="100%" height="4" alt=""/>
-
-## 🔗 Links
+## Links
 
 | Channel | Link |
 |---|---|
