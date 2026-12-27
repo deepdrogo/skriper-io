@@ -10,16 +10,16 @@
 
 ### Live support. One console.
 
-<img src="https://img.shields.io/badge/Category-Utilities-c9a855?style=for-the-badge&labelColor=0d0d0d" alt="Category: Utilities"/>
-<img src="https://img.shields.io/badge/Status-Live-ffffff?style=for-the-badge&labelColor=0d0d0d" alt="Status: Live"/>
-<a href="https://skriper.io/"><img src="https://img.shields.io/badge/Website-skriper.io-1a1a1a?style=for-the-badge&labelColor=0d0d0d&logo=googlechrome&logoColor=white" alt="Website"/></a>
-<a href="https://t.me/skriper_io"><img src="https://img.shields.io/badge/Telegram-%40skriper__io-1a1a1a?style=for-the-badge&labelColor=0d0d0d&logo=telegram&logoColor=white" alt="Telegram"/></a>
+<img src="https://img.shields.io/badge/Category-Utilities-c9c9c9?style=for-the-badge&labelColor=0a0a0a" alt="Category: Utilities"/>
+<img src="https://img.shields.io/badge/Status-Live-ffffff?style=for-the-badge&labelColor=0a0a0a" alt="Status: Live"/>
+<a href="https://skriper.io/"><img src="https://img.shields.io/badge/Website-skriper.io-1f1f1f?style=for-the-badge&labelColor=0a0a0a&logo=googlechrome&logoColor=white" alt="Website"/></a>
+<a href="https://t.me/skriper_io"><img src="https://img.shields.io/badge/Telegram-%40skriper__io-1f1f1f?style=for-the-badge&labelColor=0a0a0a&logo=telegram&logoColor=white" alt="Telegram"/></a>
 
-<a href="https://drogoz.network"><img src="https://img.shields.io/badge/Part%20of-Drogoz%20Network-c9a855?style=for-the-badge&labelColor=000000" alt="Part of Drogoz Network"/></a>
+<a href="https://drogoz.network"><img src="https://img.shields.io/badge/Part%20of-Drogoz%20Network-c9c9c9?style=for-the-badge&labelColor=000000" alt="Part of Drogoz Network"/></a>
 
 <br/>
 
-<a href="https://skriper.io/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20%20Website-ffffff?style=for-the-badge" alt="Website"/></a> <a href="https://drogoz.network/services/Skriper/"><img src="https://img.shields.io/badge/%F0%9F%93%84%20%20Details%20on%20drogoz.network-1a1a1a?style=for-the-badge" alt="Details"/></a> <a href="https://t.me/drogoz"><img src="https://img.shields.io/badge/%F0%9F%8E%A5%20%20Free%20live%20demonstration-c9a855?style=for-the-badge" alt="Demo"/></a>
+<a href="https://skriper.io/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20%20Website-ffffff?style=for-the-badge" alt="Website"/></a> <a href="https://drogoz.network/services/Skriper/"><img src="https://img.shields.io/badge/%F0%9F%93%84%20%20Details%20on%20drogoz.network-1f1f1f?style=for-the-badge" alt="Details"/></a> <a href="https://t.me/drogoz"><img src="https://img.shields.io/badge/%F0%9F%8E%A5%20%20Free%20live%20demonstration-c9c9c9?style=for-the-badge" alt="Demo"/></a>
 
 </div>
 
@@ -76,15 +76,15 @@ Custom-branded extensions and real-time updates keep the browser experience conn
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="assets/skriper-site-0.jpg" alt="Skriper — Support Chat Tool"/><br/><sub>Skriper — Support Chat Tool</sub></td>
-<td width="50%" align="center"><img src="assets/skriper-site-1.jpg" alt="Skriper — onboarding overview"/><br/><sub>Skriper — onboarding overview</sub></td>
+<td width="50%" align="center"><img src="assets/skriper-site-0.jpg" alt="Skriper support chat and public conversation preview"/><br/><sub>Skriper support chat and public conversation preview</sub></td>
+<td width="50%" align="center"><img src="assets/skriper-site-1.jpg" alt="Skriper onboarding for support teams"/><br/><sub>Skriper onboarding for support teams</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/skriper-site-2.jpg" alt="Skriper — platform features"/><br/><sub>Skriper — platform features</sub></td>
-<td width="50%" align="center"><img src="assets/skriper-product-1.png" alt="Skriper — product interface"/><br/><sub>Skriper — product interface</sub></td>
+<td width="50%" align="center"><img src="assets/skriper-site-2.jpg" alt="Platform capabilities and management tools"/><br/><sub>Platform capabilities and management tools</sub></td>
+<td width="50%" align="center"><img src="assets/skriper-product-1.png" alt="Skriper support chat illustration from the public demo"/><br/><sub>Skriper support chat illustration from the public demo</sub></td>
 </tr>
 <tr>
-<td colspan="2" align="center"><img src="assets/skriper-product-2.png" alt="Skriper — product interface"/><br/><sub>Skriper — product interface</sub></td>
+<td colspan="2" align="center"><img src="assets/skriper-product-2.png" alt="Skriper support chat homepage on a phone"/><br/><sub>Skriper support chat homepage on a phone</sub></td>
 </tr>
 </table>
 
@@ -123,12 +123,12 @@ See the [official Skriper website](https://skriper.io/) for current service opti
   <b>Made by <a href="https://drogoz.network">Drogoz Network</a></b><br/>
   <sub>One network — all your services · Premium SaaS Network</sub>
   <br/><br/>
-  <a href="https://github.com/deepdrogo/deepdrogo"><img src="https://img.shields.io/badge/%E2%86%90%20Back%20to%20the%20Drogoz%20Network%20profile-0d0d0d?style=flat-square" alt="Profile"/></a>
-  <a href="https://drogoz.network"><img src="https://img.shields.io/badge/drogoz.network-1a1a1a?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
-  <a href="https://t.me/drogoz"><img src="https://img.shields.io/badge/%40drogoz-1a1a1a?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/></a>
-  <a href="mailto:hello@drogoz.network"><img src="https://img.shields.io/badge/hello%40drogoz.network-1a1a1a?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/deepdrogo/deepdrogo"><img src="https://img.shields.io/badge/%E2%86%90%20Back%20to%20the%20Drogoz%20Network%20profile-0a0a0a?style=flat-square" alt="Profile"/></a>
+  <a href="https://drogoz.network"><img src="https://img.shields.io/badge/drogoz.network-1f1f1f?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="https://t.me/drogoz"><img src="https://img.shields.io/badge/%40drogoz-1f1f1f?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/></a>
+  <a href="mailto:hello@drogoz.network"><img src="https://img.shields.io/badge/hello%40drogoz.network-1f1f1f?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <br/><br/>
-  <sub><b>More from the network:</b> <a href="https://github.com/deepdrogo/drog-ai">Drog AI</a> · <a href="https://github.com/deepdrogo/mymask-ai">MyMask AI</a> · <a href="https://github.com/deepdrogo/replika">Replika</a> · <a href="https://github.com/deepdrogo/lidaro-ai">Lidaro AI</a> · <a href="https://github.com/deepdrogo/imperatori">IMPERATORI</a> · <a href="https://github.com/deepdrogo/zoi-talks">ZOI Talks</a> · <a href="https://github.com/deepdrogo/riderswap-io">RiderSwap</a> · <a href="https://github.com/deepdrogo/verifhub-ai">VerifHub AI</a> · <a href="https://github.com/deepdrogo/vadira-net">Vadira</a> · <a href="https://github.com/deepdrogo/mytasker">MyTasker</a> · <a href="https://github.com/deepdrogo/mamont-tech">Mamont</a> · <a href="https://github.com/deepdrogo/drogscan">DrogScan</a></sub>
+  <sub><b>More from the network:</b> <a href="https://github.com/deepdrogo/mymask-ai">MyMask AI</a> · <a href="https://github.com/deepdrogo/replika">Replika</a> · <a href="https://github.com/deepdrogo/lidaro-ai">Lidaro AI</a> · <a href="https://github.com/deepdrogo/imperatori">IMPERATORI</a> · <a href="https://github.com/deepdrogo/zoi-talks">ZOI Talks</a> · <a href="https://github.com/deepdrogo/riderswap-io">RiderSwap</a> · <a href="https://github.com/deepdrogo/verifhub-ai">VerifHub AI</a> · <a href="https://github.com/deepdrogo/vadira-net">Vadira</a> · <a href="https://github.com/deepdrogo/mytasker">MyTasker</a> · <a href="https://github.com/deepdrogo/mamont-tech">Mamont</a> · <a href="https://github.com/deepdrogo/drogscan">DrogScan</a></sub>
   <br/><br/>
   <sub>© 2026 Drogoz Network. All rights reserved. Provided strictly for lawful use — see the <a href="https://drogoz.network/legal/">Legal Center</a>. Each user is solely responsible for how they use the software.</sub>
 </div>
